@@ -4,9 +4,16 @@ Use it with your own risk.
 
 *** Nokia 3.2 codename deadpool port*** 
 Enables Nura OS booting from the  qualcomm msm89x7 chip family running.
+The kernel is booting with lk2nd check out also https://github.com/msm8916-mainline/lk2nd.
+Flashing writes in userdata. 
+It is running alpine, but with systemd. Yes, hearing that is pain.. I am sorry. 
+
+
 
 Currently, the build is unstable, there are serious bugs existent.
-GPU acceleration, Battery percentage, usb devices, usb networking, audio, camera and installing flatpaks from the App store are not working.
+
+what works:
+boot chain, Phosh, GPU acceleration, Battery percentage, usb devices, usb networking, audio, camera and installing flatpaks from the App store are not working.
 
 What works: Display, Touchscreen, Wifi, SD card, installing packages from a terminal.
 
