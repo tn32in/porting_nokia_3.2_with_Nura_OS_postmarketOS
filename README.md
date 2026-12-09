@@ -17,6 +17,12 @@ boot chain, Phosh, GPU acceleration, Battery percentage, usb devices, usb networ
 
 What works: Display, Touchscreen, Wifi, SD card, installing packages from a terminal.
 
+Unlocking the bootloader:
+1.  enable developer options
+2.  enable adb debugging and unlocking the bootloader in developer options
+3.  boot into the phones boot menu with restart + Volume down
+4.  choose fastboot
+5.  from a Computer connect the phone and run "fastboot unlock bootloader-go"
 
 
 I am not aware of any licensing violation. The code is addressing the closed source firmware on the phone directly and does not copying any parts of it.
