@@ -1,0 +1,30 @@
+CREDITS
+
+This port would not exist without the work of many people creating open source software for free in their valuable time!
+
+Projects and people
+msm89x7-mainline / Nura (Barnabás Czéman, barni2000) — maintainer of themsm89x7-mainline Linux fork and the Nura OS image this port is built on.The kernel source, many msm8917/msm8937/qm215 device trees, and theextcon-usb-dummy driver come from that project.
+lk2nd developers (Nikita Travkin and the postmarketOS Qualcomm community) —the secondary bootloader this port depends on for booting and charging.
+postmarketOS — the distribution, pmbootstrap, and the community knowledgethat made a mainline port of this device realistic.
+Luca Weiss (z3ntu) — upstream author of much of the Qualcomm PMIC andmsm89x7-era device tree work this port builds on.
+msm8916-mainline community — the driver and device tree groundwork forQualcomm msm89xx SoCs that later forks extended.
+FocalTech touchscreen driver work — community efforts on the ft5x06driver family, used for the Nokia 3.2 touch panel.
+And thanks to faveoled, the developer who built the first booting linux image.
+
+What is created from my own machine
+sdm429-nokia-deadpool.dts (device tree for the Nokia 3.2)
+deadpool-dts.patch (kernel patch)
+device package configuration, documentation, and test notes
+Legal note
+This repository contains no proprietary firmware. Stock binaries from
+HMD Global or Qualcomm (boot.img, .mbn/.mdt, modem, zAP firmware, the
+original device tree blob) are NOT included and must not be added.
+Those remain the property of their owners.
+
+Mistral AI Vibe Work was used as help to create this project. 
+Preparations like unlocking the bootloader and deciding to work on the project was done by my own.
+Rooting the device was done with this guide from xda: https://xdaforums.com/t/updated-guide-how-to-root-your-nokia-3-2.4664336/
+Creating a roadmap for porting, writing terminal commands and analysing the terminal output Mistral AI was used over .
+Shell scrips like battery.sh or code blocks in deadpool-dts.patch were written by Mistral.
+
+
